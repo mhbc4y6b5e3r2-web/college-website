@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Student Colleges — Beginner Project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="64" height="64">
+          <rect x="6" y="22" width="52" height="28" rx="2" fill="rgba(255,255,255,0.12)"></rect>
+          <path d="M12 22 L32 6 L52 22" fill="none" stroke="white" stroke-width="2"/>
+        </svg>
+      </div>
+      <h1 class="title">Student Colleges</h1>
+      <p class="subtitle">A simple, beginner-friendly site with information about colleges.</p>
+    </div>
+    <div class="hero-anim" aria-hidden="true"></div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search" placeholder="Search by college name, city or keyword..." aria-label="Search colleges" />
+      <select id="cityFilter" aria-label="Filter by city">
+        <option value="">All cities</option>
+      </select>
+    </section>
+
+    <section id="cards" class="cards" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Beginner Project — Muhammad Hassaan</p>
+    <p>Open `index.html` in your browser or run a simple server (see README).</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

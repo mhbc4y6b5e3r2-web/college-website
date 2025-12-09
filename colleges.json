@@ -1,0 +1,42 @@
+[
+  {
+    "name":"National University of Sciences and Technology (NUST)",
+    "city":"Islamabad",
+    "type":"Public",
+    "description":"One of Pakistan's top universities for engineering and technology with multiple faculties and research programs.",
+    "website":"https://nust.edu.pk/",
+    "courses":["Engineering","Computer Science","Business"]
+  },
+  {
+    "name":"University of the Punjab",
+    "city":"Lahore",
+    "type":"Public",
+    "description":"A historic and large university offering a wide range of subjects and research opportunities.",
+    "website":"http://www.pu.edu.pk/",
+    "courses":["Arts","Science","Law"]
+  },
+  {
+    "name":"Lahore University of Management Sciences (LUMS)",
+    "city":"Lahore",
+    "type":"Private",
+    "description":"A top private university known for business, management, and social sciences programs.",
+    "website":"https://lums.edu.pk/",
+    "courses":["Business","Economics","Computer Science"]
+  },
+  {
+    "name":"COMSATS University",
+    "city":"Islamabad",
+    "type":"Public",
+    "description":"Focuses on science and technology and has multiple campuses across the country.",
+    "website":"http://comsats.edu.pk/",
+    "courses":["Computer Science","Engineering","Sciences"]
+  },
+  {
+    "name":"Kinnaird College for Women",
+    "city":"Lahore",
+    "type":"Private",
+    "description":"A well-known women's college offering strong programs in arts and sciences.",
+    "website":"https://kinnaird.edu.pk/",
+    "courses":["Arts","Sciences"]
+  }
+]
